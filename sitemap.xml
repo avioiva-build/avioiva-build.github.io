@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Update the domain below after you know your final URL
+     (e.g. https://YOUR-USERNAME.github.io/ or a custom domain). -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://YOUR-DOMAIN.example/index.html</loc><priority>1.0</priority></url>
+  <url><loc>https://YOUR-DOMAIN.example/about.html</loc><priority>0.8</priority></url>
+  <url><loc>https://YOUR-DOMAIN.example/products.html</loc><priority>0.9</priority></url>
+  <url><loc>https://YOUR-DOMAIN.example/studio.html</loc><priority>0.8</priority></url>
+  <url><loc>https://YOUR-DOMAIN.example/projects.html</loc><priority>0.8</priority></url>
+  <url><loc>https://YOUR-DOMAIN.example/journal/index.html</loc><priority>0.7</priority></url>
+  <url><loc>https://YOUR-DOMAIN.example/journal/why-avioiva-exists.html</loc><priority>0.6</priority></url>
+  <url><loc>https://YOUR-DOMAIN.example/journal/designing-for-quiet-software.html</loc><priority>0.6</priority></url>
+  <url><loc>https://YOUR-DOMAIN.example/journal/two-languages-one-voice.html</loc><priority>0.6</priority></url>
+  <url><loc>https://YOUR-DOMAIN.example/contact.html</loc><priority>0.7</priority></url>
+  <url><loc>https://YOUR-DOMAIN.example/privacy.html</loc><priority>0.3</priority></url>
+</urlset>
