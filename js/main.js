@@ -11,6 +11,14 @@
     lang = localStorage.getItem(KEY) === 'bn' ? 'bn' : 'en';
   } catch (e) { /* storage unavailable (e.g. some file:// contexts) */ }
 
+  /* Decode stray HTML entities in data attributes (e.g. "&amp;" -> "&") */
+  function dec(s) {
+    if (!s || s.indexOf('&') === -1) return s;
+    var t = document.createElement('textarea');
+    t.innerHTML = s;
+    return t.value;
+  }
+
   function apply(l) {
     document.documentElement.setAttribute('lang', l);
     var useEn = l !== 'bn';
@@ -20,7 +28,7 @@
     for (var i = 0; i < nodes.length; i++) {
       var el = nodes[i];
       var v = el.getAttribute(useEn ? 'data-en' : 'data-bn');
-      if (v !== null) el.textContent = v;
+      if (v !== null) el.textContent = dec(v);
     }
 
     /* HTML swaps (optional) */
@@ -35,14 +43,14 @@
     var body = document.body;
     if (body) {
       var t = body.getAttribute('data-title-' + l);
-      if (t) document.title = t;
+      if (t) document.title = dec(t);
     }
 
     /* Meta description (uses data-desc-en / data-desc-bn) */
     var meta = document.querySelector('meta[name="description"]');
     if (meta) {
       var d = meta.getAttribute(useEn ? 'data-desc-en' : 'data-desc-bn');
-      if (d) meta.setAttribute('content', d);
+      if (d) meta.setAttribute('content', dec(d));
     }
 
     /* Persist + button state */

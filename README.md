@@ -65,8 +65,8 @@ the DNS records GitHub shows you. Tick **Enforce HTTPS** once verified.
 - **Journal entries** — the three posts in `journal.html` are sample
   placeholders; replace titles, dates and excerpts with your own.
 - **Product availability** — "In active development" chips on
-  `products.html` / `projects.html` can be updated when MOVIIEA, MUSIIEA
-  or DOCIIEA launch.
+  `products.html` / `projects.html` can be updated when MOVIIEA, MUSIIEA,
+  DOCIIEA or FINANCIIEA launch.
 
 ## Editing content
 
