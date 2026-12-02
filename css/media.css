@@ -1,0 +1,28 @@
+
+/* ---------- YouTube media feed ---------- */
+.media-channel { padding: 30px 0 54px; border-top: 1px solid var(--border); }
+.media-channel:first-of-type { border-top: 0; padding-top: 12px; }
+.media-channel-head { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 16px; margin-bottom: 24px; }
+.media-channel-head .section-title { margin-bottom: 0; }
+.media-channel-head .link-arrow { margin-top: 0; }
+.video-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; }
+.video-card { min-width: 0; overflow: hidden; border: 1px solid var(--border); border-radius: var(--radius); background: linear-gradient(180deg, var(--surface), #0d1016); transition: transform .25s, border-color .25s, box-shadow .25s; }
+.video-card:hover { transform: translateY(-4px); border-color: rgba(34, 211, 238, .42); box-shadow: 0 16px 38px rgba(34, 211, 238, .09); }
+.video-thumb { display: block; position: relative; aspect-ratio: 16 / 9; overflow: hidden; background: linear-gradient(135deg, #151b28, #242033); }
+.video-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .35s; }
+.video-card:hover .video-thumb img { transform: scale(1.035); }
+.video-thumb.thumb-unavailable::after { content: "AVIOIVA"; position: absolute; inset: 0; display: grid; place-items: center; color: var(--muted); font: 700 20px var(--font-logo); letter-spacing: .16em; }
+.video-play { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 54px; height: 54px; display: grid; place-items: center; padding-left: 3px; border: 1px solid rgba(255,255,255,.45); border-radius: 50%; background: rgba(8,10,14,.78); color: #fff; font-size: 18px; transition: background .2s, transform .2s; }
+.video-thumb:hover .video-play { background: rgba(34, 211, 238, .9); color: #071116; transform: translate(-50%, -50%) scale(1.06); }
+.video-card-body { padding: 18px 20px 20px; }
+.video-title { font-size: 17px; line-height: 1.45; font-weight: 600; }
+.video-title a:hover { color: var(--cyan-soft); }
+.video-date { margin-top: 10px; color: var(--faint); font-size: 12.5px; }
+.video-empty { color: var(--muted); padding: 22px; border: 1px dashed var(--border); border-radius: var(--radius); }
+.feed-updated { color: var(--faint); font-size: 12px; margin-top: 28px; }
+.media-intro { max-width: 720px; }
+@media (max-width: 680px) {
+  .video-grid { grid-template-columns: 1fr; gap: 16px; }
+  .video-card-body { padding: 16px; }
+  .video-title { font-size: 16px; }
+}
