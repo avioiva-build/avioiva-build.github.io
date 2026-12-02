@@ -73,7 +73,7 @@ def main():
     if not output["channels"]:
         raise RuntimeError("No channel feed could be refreshed. " + "; ".join(errors))
     if errors:
-        print("Warning: " + "; ".join(errors), file=sys.stderr)
+        raise RuntimeError("Feed refresh incomplete; keeping the previous JSON file. " + "; ".join(errors))
     with open("data/youtube-videos.json", "w", encoding="utf-8") as file:
         json.dump(output, file, ensure_ascii=False, indent=2)
         file.write("\n")
