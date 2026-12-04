@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T01:03:49.113632+00:00",
+  "generatedAt": "2026-12-04T14:49:04.922252+00:00",
   "channels": [
     {
       "key": "english",
@@ -8,18 +8,18 @@
       "url": "https://www.youtube.com/@AVIOIVA",
       "videos": [
         {
+          "id": "2cCiWPoz7lw",
+          "title": "How Did Vikings Navigate the Oceans Without a Compass? 🧭⚔️",
+          "url": "https://www.youtube.com/watch?v=2cCiWPoz7lw",
+          "thumbnail": "https://i.ytimg.com/vi/2cCiWPoz7lw/hqdefault.jpg",
+          "published": "2026-12-04T01:30:32+00:00"
+        },
+        {
           "id": "TYRPWKtMVrg",
           "title": "NYC's Famous Skyscraper Almost Collapsed! 😱 | The Hidden Engineering Disaster",
           "url": "https://www.youtube.com/watch?v=TYRPWKtMVrg",
           "thumbnail": "https://i.ytimg.com/vi/TYRPWKtMVrg/hqdefault.jpg",
           "published": "2026-12-01T01:30:26+00:00"
-        },
-        {
-          "id": "CtbXCh7Smfs",
-          "title": "Cows Have Best Friends Too! 🐄❤️ And They Miss Them When Apart!",
-          "url": "https://www.youtube.com/watch?v=CtbXCh7Smfs",
-          "thumbnail": "https://i.ytimg.com/vi/CtbXCh7Smfs/hqdefault.jpg",
-          "published": "2026-11-29T01:30:13+00:00"
         }
       ]
     },
@@ -30,18 +30,18 @@
       "url": "https://www.youtube.com/@avioiva_bangla",
       "videos": [
         {
+          "id": "_xtG4bfrVi4",
+          "title": "পাকিস্তানে একটি গাছকে দেওয়া হয়েছে যাবজ্জীবন কারাদণ্ড! 😱🌳 | The Prisoner Tree",
+          "url": "https://www.youtube.com/watch?v=_xtG4bfrVi4",
+          "thumbnail": "https://i.ytimg.com/vi/_xtG4bfrVi4/hqdefault.jpg",
+          "published": "2026-12-04T13:15:08+00:00"
+        },
+        {
           "id": "E1S9YrXVn_8",
           "title": "পৃথিবীর একমাত্র অমর প্রাণী? এই জেলিফিশ কখনো বুড়ো হয় না! 😱 | Immortal Jellyfish",
           "url": "https://www.youtube.com/watch?v=E1S9YrXVn_8",
           "thumbnail": "https://i.ytimg.com/vi/E1S9YrXVn_8/hqdefault.jpg",
           "published": "2026-12-03T13:15:19+00:00"
-        },
-        {
-          "id": "FmhlGjVKamI",
-          "title": "মহাকাশে দুটি ধাতু ছুঁলেই কি চিরতরে জোড়া লেগে যায়? 😱 | Cold Welding Mystery",
-          "url": "https://www.youtube.com/watch?v=FmhlGjVKamI",
-          "thumbnail": "https://i.ytimg.com/vi/FmhlGjVKamI/hqdefault.jpg",
-          "published": "2026-12-01T13:15:36+00:00"
         }
       ]
     }
