@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T00:01:43.390021+00:00",
+  "generatedAt": "2026-12-06T07:28:45.194675+00:00",
   "channels": [
     {
       "key": "english",
@@ -8,18 +8,18 @@
       "url": "https://www.youtube.com/@AVIOIVA",
       "videos": [
         {
+          "id": "t7aU5RNhTzs",
+          "title": "Why Are Travellers Swapping Pants at Airports? 😂✈️ | The Ugly Pants Trend",
+          "url": "https://www.youtube.com/watch?v=t7aU5RNhTzs",
+          "thumbnail": "https://i.ytimg.com/vi/t7aU5RNhTzs/hqdefault.jpg",
+          "published": "2026-12-06T01:30:33+00:00"
+        },
+        {
           "id": "2cCiWPoz7lw",
           "title": "How Did Vikings Navigate the Oceans Without a Compass? 🧭⚔️",
           "url": "https://www.youtube.com/watch?v=2cCiWPoz7lw",
           "thumbnail": "https://i.ytimg.com/vi/2cCiWPoz7lw/hqdefault.jpg",
           "published": "2026-12-04T01:30:32+00:00"
-        },
-        {
-          "id": "TYRPWKtMVrg",
-          "title": "NYC's Famous Skyscraper Almost Collapsed! 😱 | The Hidden Engineering Disaster",
-          "url": "https://www.youtube.com/watch?v=TYRPWKtMVrg",
-          "thumbnail": "https://i.ytimg.com/vi/TYRPWKtMVrg/hqdefault.jpg",
-          "published": "2026-12-01T01:30:26+00:00"
         }
       ]
     },
